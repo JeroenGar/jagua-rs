@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796115970421,
+  "lastUpdate": 1796115986662,
   "repoUrl": "https://github.com/JeroenGar/jagua-rs",
   "entries": {
     "Performance Tracker": [
@@ -4839,6 +4839,48 @@ window.BENCHMARK_DATA = {
             "name": "cde_detect_1k",
             "value": 129523,
             "range": "± 1880",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "528284aecc910e013ae2634524ffd3b6e8114b01",
+          "message": "Bump anyhow from 1.0.104 to 1.0.105 (#151)\n\nBumps [anyhow](https://github.com/dtolnay/anyhow) from 1.0.104 to 1.0.105.\n- [Release notes](https://github.com/dtolnay/anyhow/releases)\n- [Commits](https://github.com/dtolnay/anyhow/compare/1.0.104...1.0.105)\n\n---\nupdated-dependencies:\n- dependency-name: anyhow\n  dependency-version: 1.0.105\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-01T10:04:11+01:00",
+          "tree_id": "14c9f90c7e7f1c7058f0674d3bde0e319c83ad35",
+          "url": "https://github.com/JeroenGar/jagua-rs/commit/528284aecc910e013ae2634524ffd3b6e8114b01"
+        },
+        "date": 1796115986229,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "cde_collect_1k",
+            "value": 758848,
+            "range": "± 23518",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "cde_update_1k",
+            "value": 887263,
+            "range": "± 5290",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "cde_detect_1k",
+            "value": 132748,
+            "range": "± 1871",
             "unit": "ns/iter"
           }
         ]
