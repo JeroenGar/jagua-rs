@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795709698298,
+  "lastUpdate": 1796115911648,
   "repoUrl": "https://github.com/JeroenGar/jagua-rs",
   "entries": {
     "Performance Tracker": [
@@ -4755,6 +4755,48 @@ window.BENCHMARK_DATA = {
             "name": "cde_detect_1k",
             "value": 108448,
             "range": "± 1712",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "21df907185ec8698ca66dad0346042d460ae2de9",
+          "message": "Bump clap from 4.6.9 to 4.6.10 (#149)\n\nBumps [clap](https://github.com/clap-rs/clap) from 4.6.9 to 4.6.10.\n- [Release notes](https://github.com/clap-rs/clap/releases)\n- [Changelog](https://github.com/clap-rs/clap/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/clap-rs/clap/compare/clap_complete-v4.6.9...clap_complete-v4.6.10)\n\n---\nupdated-dependencies:\n- dependency-name: clap\n  dependency-version: 4.6.10\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-01T10:02:58+01:00",
+          "tree_id": "b9bb3ca2ca6c66f21e7488137aa39ebfeee70199",
+          "url": "https://github.com/JeroenGar/jagua-rs/commit/21df907185ec8698ca66dad0346042d460ae2de9"
+        },
+        "date": 1796115911216,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "cde_collect_1k",
+            "value": 762650,
+            "range": "± 23588",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "cde_update_1k",
+            "value": 923806,
+            "range": "± 16211",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "cde_detect_1k",
+            "value": 131772,
+            "range": "± 2295",
             "unit": "ns/iter"
           }
         ]
