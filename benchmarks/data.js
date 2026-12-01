@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796115911648,
+  "lastUpdate": 1796115970421,
   "repoUrl": "https://github.com/JeroenGar/jagua-rs",
   "entries": {
     "Performance Tracker": [
@@ -4797,6 +4797,48 @@ window.BENCHMARK_DATA = {
             "name": "cde_detect_1k",
             "value": 131772,
             "range": "± 2295",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "1e1d16a4bd030761d67fa5e2b2887cbf75b9689d",
+          "message": "Bump geo-types from 0.7.20 to 0.7.21 (#152)\n\nBumps [geo-types](https://github.com/georust/geo) from 0.7.20 to 0.7.21.\n- [Changelog](https://github.com/georust/geo/blob/main/CHANGES.md)\n- [Commits](https://github.com/georust/geo/compare/geo-types-0.7.20...geo-types-0.7.21)\n\n---\nupdated-dependencies:\n- dependency-name: geo-types\n  dependency-version: 0.7.21\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-01T10:03:57+01:00",
+          "tree_id": "4c651e3ed266495232b25414a899fae2a8054faa",
+          "url": "https://github.com/JeroenGar/jagua-rs/commit/1e1d16a4bd030761d67fa5e2b2887cbf75b9689d"
+        },
+        "date": 1796115969680,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "cde_collect_1k",
+            "value": 819266,
+            "range": "± 28041",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "cde_update_1k",
+            "value": 790255,
+            "range": "± 5582",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "cde_detect_1k",
+            "value": 129523,
+            "range": "± 1880",
             "unit": "ns/iter"
           }
         ]
