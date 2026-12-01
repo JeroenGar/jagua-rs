@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796115986662,
+  "lastUpdate": 1796115994550,
   "repoUrl": "https://github.com/JeroenGar/jagua-rs",
   "entries": {
     "Performance Tracker": [
@@ -4881,6 +4881,48 @@ window.BENCHMARK_DATA = {
             "name": "cde_detect_1k",
             "value": 132748,
             "range": "± 1871",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "c698d366f470ff22c0f90dc1ff6382ec901d5c2c",
+          "message": "Bump jiff from 1.0.2 to 1.0.3 (#150)\n\nBumps [jiff](https://github.com/BurntSushi/jiff) from 1.0.2 to 1.0.3.\n- [Changelog](https://github.com/BurntSushi/jiff/blob/master/CHANGELOG.md)\n- [Commits](https://github.com/BurntSushi/jiff/compare/1.0.2...1.0.3)\n\n---\nupdated-dependencies:\n- dependency-name: jiff\n  dependency-version: 1.0.3\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-01T10:04:22+01:00",
+          "tree_id": "55313e3a4f54ae2c0f27769c061c0211830b078b",
+          "url": "https://github.com/JeroenGar/jagua-rs/commit/c698d366f470ff22c0f90dc1ff6382ec901d5c2c"
+        },
+        "date": 1796115993636,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "cde_collect_1k",
+            "value": 764818,
+            "range": "± 23583",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "cde_update_1k",
+            "value": 887161,
+            "range": "± 7256",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "cde_detect_1k",
+            "value": 133491,
+            "range": "± 9096",
             "unit": "ns/iter"
           }
         ]
