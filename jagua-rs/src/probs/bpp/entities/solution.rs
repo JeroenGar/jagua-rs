@@ -26,8 +26,13 @@ impl BPSolution {
         &self.layout_bins
     }
 
+    /// Placed item area divided by the area of all layouts, or 0.0 if there are no layouts.
     #[must_use]
     pub fn density(&self) -> f32 {
+        if self.layout_snapshots.is_empty() {
+            return 0.0;
+        }
+
         let total_bin_area = self
             .layout_snapshots
             .values()

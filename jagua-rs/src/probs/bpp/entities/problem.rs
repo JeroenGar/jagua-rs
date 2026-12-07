@@ -201,8 +201,13 @@ impl BPProblem {
         &self.bin_stock_qtys
     }
 
+    /// Placed item area divided by the area of all open layouts, or 0.0 if no layout is open.
     #[must_use]
     pub fn density(&self) -> f32 {
+        if self.layouts.is_empty() {
+            return 0.0;
+        }
+
         let total_bin_area = self
             .layouts
             .values()
