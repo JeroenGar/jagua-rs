@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796684999407,
+  "lastUpdate": 1796687638580,
   "repoUrl": "https://github.com/JeroenGar/jagua-rs",
   "entries": {
     "Performance Tracker": [
@@ -5007,6 +5007,48 @@ window.BENCHMARK_DATA = {
             "name": "cde_detect_1k",
             "value": 98908,
             "range": "± 1322",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "8a2c6555f22b607c2767f1b92018c64fe6619362",
+          "message": "Bump geo from 0.33.1 to 0.34.0 (#155)\n\nBumps [geo](https://github.com/georust/geo) from 0.33.1 to 0.34.0.\n- [Changelog](https://github.com/georust/geo/blob/main/CHANGES.md)\n- [Commits](https://github.com/georust/geo/compare/geo-0.33.1...geo-0.34.0)\n\n---\nupdated-dependencies:\n- dependency-name: geo\n  dependency-version: 0.34.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-08T00:52:19+01:00",
+          "tree_id": "424b9e17e3c4210a3f529b39dab3550f1f995ac5",
+          "url": "https://github.com/JeroenGar/jagua-rs/commit/8a2c6555f22b607c2767f1b92018c64fe6619362"
+        },
+        "date": 1796687638125,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "cde_collect_1k",
+            "value": 514194,
+            "range": "± 18302",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "cde_update_1k",
+            "value": 480020,
+            "range": "± 23662",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "cde_detect_1k",
+            "value": 93692,
+            "range": "± 4175",
             "unit": "ns/iter"
           }
         ]
