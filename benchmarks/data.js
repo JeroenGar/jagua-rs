@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796115994550,
+  "lastUpdate": 1796640493971,
   "repoUrl": "https://github.com/JeroenGar/jagua-rs",
   "entries": {
     "Performance Tracker": [
@@ -4923,6 +4923,48 @@ window.BENCHMARK_DATA = {
             "name": "cde_detect_1k",
             "value": 133491,
             "range": "± 9096",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "jeroen.gardeyn@hotmail.com",
+            "name": "Jeroen Gardeyn",
+            "username": "JeroenGar"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "2402f0d3420fbc8a632141c6185d6f2977d8c0a6",
+          "message": "Return a density of 0.0 for a BPProblem or BPSolution without layouts (#154)\n\nWith no open layout, density() divided 0.0 by 0.0 and returned NaN, which failed the debug check in BPProblem::save and restore.",
+          "timestamp": "2026-12-07T11:46:21+01:00",
+          "tree_id": "1608862bce29e7d0146a28c03cf0ecd87f2ab95a",
+          "url": "https://github.com/JeroenGar/jagua-rs/commit/2402f0d3420fbc8a632141c6185d6f2977d8c0a6"
+        },
+        "date": 1796640493520,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "cde_collect_1k",
+            "value": 637746,
+            "range": "± 23622",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "cde_update_1k",
+            "value": 707292,
+            "range": "± 14235",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "cde_detect_1k",
+            "value": 112478,
+            "range": "± 1463",
             "unit": "ns/iter"
           }
         ]
