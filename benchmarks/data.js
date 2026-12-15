@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797323998433,
+  "lastUpdate": 1797324042093,
   "repoUrl": "https://github.com/JeroenGar/jagua-rs",
   "entries": {
     "Performance Tracker": [
@@ -5217,6 +5217,48 @@ window.BENCHMARK_DATA = {
             "name": "cde_detect_1k",
             "value": 99117,
             "range": "± 1231",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "95ed1800e67793b18fd37b40468cb9eeab8a7588",
+          "message": "Bump env_logger from 0.11.12 to 0.11.13 (#161)\n\nBumps [env_logger](https://github.com/rust-cli/env_logger) from 0.11.12 to 0.11.13.\n- [Release notes](https://github.com/rust-cli/env_logger/releases)\n- [Changelog](https://github.com/rust-cli/env_logger/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/rust-cli/env_logger/compare/v0.11.12...v0.11.13)\n\n---\nupdated-dependencies:\n- dependency-name: env_logger\n  dependency-version: 0.11.13\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-15T09:37:57+01:00",
+          "tree_id": "48a5508b5cd306e394b60f0f2ab4d8fc4e23fca4",
+          "url": "https://github.com/JeroenGar/jagua-rs/commit/95ed1800e67793b18fd37b40468cb9eeab8a7588"
+        },
+        "date": 1797324041725,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "cde_collect_1k",
+            "value": 744240,
+            "range": "± 24264",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "cde_update_1k",
+            "value": 858515,
+            "range": "± 5841",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "cde_detect_1k",
+            "value": 132298,
+            "range": "± 1626",
             "unit": "ns/iter"
           }
         ]
