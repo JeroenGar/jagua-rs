@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797323972747,
+  "lastUpdate": 1797323983595,
   "repoUrl": "https://github.com/JeroenGar/jagua-rs",
   "entries": {
     "Performance Tracker": [
@@ -5091,6 +5091,48 @@ window.BENCHMARK_DATA = {
             "name": "cde_detect_1k",
             "value": 112001,
             "range": "± 1044",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "1a8a60e3ab52fedf299cd153d666a47603118704",
+          "message": "Bump rand from 0.10.4 to 0.10.5 (#160)\n\nBumps [rand](https://github.com/rust-random/rand) from 0.10.4 to 0.10.5.\n- [Release notes](https://github.com/rust-random/rand/releases)\n- [Changelog](https://github.com/rust-random/rand/blob/master/CHANGELOG.md)\n- [Commits](https://github.com/rust-random/rand/compare/0.10.4...0.10.5)\n\n---\nupdated-dependencies:\n- dependency-name: rand\n  dependency-version: 0.10.5\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-15T09:37:53+01:00",
+          "tree_id": "acea11c34a76152156f5fa91bd75c4321310b4ec",
+          "url": "https://github.com/JeroenGar/jagua-rs/commit/1a8a60e3ab52fedf299cd153d666a47603118704"
+        },
+        "date": 1797323983166,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "cde_collect_1k",
+            "value": 623458,
+            "range": "± 48656",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "cde_update_1k",
+            "value": 577474,
+            "range": "± 31936",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "cde_detect_1k",
+            "value": 96355,
+            "range": "± 3466",
             "unit": "ns/iter"
           }
         ]
