@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796687638580,
+  "lastUpdate": 1797323972747,
   "repoUrl": "https://github.com/JeroenGar/jagua-rs",
   "entries": {
     "Performance Tracker": [
@@ -5049,6 +5049,48 @@ window.BENCHMARK_DATA = {
             "name": "cde_detect_1k",
             "value": 93692,
             "range": "± 4175",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "6624879658cb5f7d53f31e3766eb8cc39411bce4",
+          "message": "Bump serde_json from 1.0.154 to 1.0.157 (#157)\n\nBumps [serde_json](https://github.com/serde-rs/json) from 1.0.154 to 1.0.157.\n- [Release notes](https://github.com/serde-rs/json/releases)\n- [Commits](https://github.com/serde-rs/json/compare/v1.0.154...v1.0.157)\n\n---\nupdated-dependencies:\n- dependency-name: serde_json\n  dependency-version: 1.0.157\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-15T09:37:40+01:00",
+          "tree_id": "6a637e0ac1fdf4bbb0d57c246821247c1fef0fc6",
+          "url": "https://github.com/JeroenGar/jagua-rs/commit/6624879658cb5f7d53f31e3766eb8cc39411bce4"
+        },
+        "date": 1797323972312,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "cde_collect_1k",
+            "value": 640075,
+            "range": "± 25446",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "cde_update_1k",
+            "value": 694072,
+            "range": "± 7145",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "cde_detect_1k",
+            "value": 112001,
+            "range": "± 1044",
             "unit": "ns/iter"
           }
         ]
