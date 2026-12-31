@@ -53,6 +53,7 @@ pub struct ShapeModifyConfig {
 /// Its bounding box never exceeds that of the original shape.
 /// The procedure sequentially eliminates edges until either the change in area (ratio)
 /// exceeds `max_area_delta` or the number of edges < 4.
+/// If the simplified outline is not accepted by [`SPolygon::new`], the original shape is returned unchanged.
 pub fn simplify_shape(
     shape: &SPolygon,
     mode: ShapeModifyMode,
@@ -141,8 +142,15 @@ pub fn simplify_shape(
         }
     }
 
-    //Convert it back to a simple polygon
-    let simpl_shape = SPolygon::new(ref_points).unwrap();
+    //Convert it back to a simple polygon. Near-touching edges can make the check depend on the
+    //vertex order (issue #164), so keep the original shape when the outline is refused.
+    let simpl_shape = match SPolygon::new(ref_points) {
+        Ok(simpl_shape) => simpl_shape,
+        Err(e) => {
+            warn!("[PS] simplified outline rejected ({e}), keeping the original shape");
+            return shape.clone();
+        }
+    };
 
     if simpl_shape.n_vertices() < shape.n_vertices() {
         info!(

@@ -157,6 +157,25 @@ mod shape_modification {
     }
 
     #[test]
+    fn simplify_shape_does_not_panic_on_nearly_touching_edges() {
+        // Outline from issue #164. The vertices at index 0 and 2 are 1.3e-6 apart: SPolygon::new
+        // accepted them clockwise, but the stored counterclockwise order made the almost touching
+        // edges 1 and 4 collide in f32 when simplify_shape rebuilt the polygon.
+        let points = [
+            (-280.882_14, -4.500_025_3),
+            (-282.0, -5.0),
+            (-280.882_14, -4.500_024),
+            (122.0, -9.0),
+            (-238.0, -134.0),
+        ];
+        let shape = SPolygon::new(points.map(|(x, y)| Point(x, y)).to_vec()).unwrap();
+        for mode in [ShapeModifyMode::Inflate, ShapeModifyMode::Deflate] {
+            let simplified = simplify_shape(&shape, mode, 0.0002);
+            assert!(shape_modification_valid(&shape, &simplified, mode));
+        }
+    }
+
+    #[test]
     fn simplification_does_not_grow_bounding_box() {
         // Rectangle with a V-notch in its bottom edge, see sparrow#176.
         // Replacing the corners at (0,0) and (15,0) by the intersection of their adjacent edges
